@@ -1,0 +1,19 @@
+{
+  "pollId": "team-demo-topic",
+  "title": "Choose the next demo",
+  "prompt": "Which fictional workshop should we prepare next? This poll records a preference only.",
+  "options": [
+    {
+      "value": "gardens",
+      "label": "Garden sensors"
+    },
+    {
+      "value": "weather",
+      "label": "Weather station"
+    },
+    {
+      "value": "water",
+      "label": "Watering timer"
+    }
+  ]
+}
